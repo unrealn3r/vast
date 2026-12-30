@@ -70,6 +70,9 @@ wget -c -O "$BASE/text_encoders/qwen3vl_4b_fp8_scaled.safetensors" \
 wget -c -O "$BASE/diffusion_models/krea2_turbo_fp8_scaled.safetensors" \
   "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_fp8_scaled.safetensors" || true
 
+wget -c -O "$BASE/diffusion_models/REDQW21-UNLOCKED-v2-FP8-ComfyMCP-builtwithqwen.safetensors" \
+  "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_fp8_scaled.safetensors" || true
+
 # ---------- Custom models from your public HF repo (unrealn3r/10sora) ----------
 echo "--- Custom models from unrealn3r/10sora ---"
 HF_REPO="unrealn3r/10sora"
