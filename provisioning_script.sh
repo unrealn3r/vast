@@ -39,6 +39,15 @@ if [ ! -d "comfyui-mobile-frontend" ]; then
   git clone --depth 1 https://github.com/cosmicbuffalo/comfyui-mobile-frontend
 fi
 
+# 10SOR Regeneration Gate
+if [ ! -d "ComfyUI-10SOR-Regeneration-Gate" ]; then
+  git clone --depth 1 https://github.com/10sorlabs/ComfyUI-10SOR-Regeneration-Gate.git
+fi
+# Install requirements if present
+if [ -f "ComfyUI-10SOR-Regeneration-Gate/requirements.txt" ]; then
+  pip install -q -r ComfyUI-10SOR-Regeneration-Gate/requirements.txt || true
+fi
+
 echo "=== Downloading models ==="
 BASE="/workspace/ComfyUI/models"
 mkdir -p "$BASE/diffusion_models" "$BASE/text_encoders" "$BASE/vae" "$BASE/loras"
